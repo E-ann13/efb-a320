@@ -1,0 +1,26 @@
+{
+ "name": "EFB A320",
+ "short_name": "EFB A320",
+ "description": "EFB personnel : FCOM, FCTM, QRH, MEL",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#20252b",
+ "theme_color": "#20252b",
+ "lang": "fr",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
